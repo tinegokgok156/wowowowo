@@ -24,17 +24,49 @@
     color: white;
     font-size:1rem;
   }
+  .scroll-frame {
+  width: 400px;
+  height: 300px;
+  overflow-x: auto; /* Enables horizontal scrolling */
+  overflow-y: hidden;
+  border: 3px solid blue;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  margin-top: 20px;
+}
+
+.photo-wrapper {
+  display: flex; /* Places photos side by side */
+  height: 100%;
+}
+
+.scrolling-image {
+  height: 100%
+  width: auto;
+  object-fit: cover;
+  flex-shrink: 0; 
+}
   </style>
 </head>
 <body>
   <h1>
     Hello, Cristine Dakila kang pokpok!
-  </h1><h2>
+  </h1>
+  <h2>
 pinaka dakilang pokpok sa bulacan
 </h2>
 <h3>
   cristine: babaeng nagmula sa bulacan
 </h3>
   <p>wow ha</p><p>sya ay nagmula sa malayong probinsya ng mindanao</p>
+<div class="scroll-frame">
+  <div class="photo-wrapper">
+    <img src="sangre.jpg" alt="Photo 1" class="scrolling-image">
+    <img src="khitsu.jpeg" alt="Photo 2" class="scrolling-image">
+    <img src="hugyne.jpeg" alt="Photo 3" class="scrolling-image">
+    <img src="casiopepe.jpg" alt="Photo 4" class="scrolling-image">
+    <img src="tyra.jpeg" alt="Photo 5" class="scrolling-image">
+  </div>
+</div>
 </body>
 </html>
